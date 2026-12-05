@@ -162,7 +162,7 @@ export default function Menu({
               ) : (
                 <a href={item.path} onClick={clickEvent} className="">
                   <span
-                    className="font-medium text-[17px] md:py-2 md:px-4 pb-2 md:cursor-pointer md:rounded-full md:transition-all md:duration-500 md:ease-in-out
+                    className="font-medium text-[17px] md:py-2 md:px-2 pb-2 md:cursor-pointer md:rounded-full md:transition-all md:duration-500 md:ease-in-out
                  
                   "
                   >
